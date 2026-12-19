@@ -1,0 +1,6 @@
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@//localhost:1521/FREEPDB1
+    username: SPRINGBOOT_USER
+    password: SpringApp@2026
+    driver-class-name: oracle.jdbc.OracleDriver
